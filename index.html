@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Mobile responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Savoria Restaurant | Fresh Food & Great Taste</title>
+    <meta
+        name="description"
+        content="Savoria Restaurant serves fresh, delicious food made with quality ingredients. Explore our menu and reserve your table."
+    >
+
+    <!-- Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!--navbar-->
+    <header class="header">
+        <div class="container nav">
+
+            <a href="index.html" class="logo">
+                Savoria
+            </a>
+
+            <nav class="navbar" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a href="#reservation" class="nav-btn">
+                Book a Table
+            </a>
+
+            <button
+                class="menu-btn"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+                <i  id="menu-icon" onclick="openmenu()" class="fa-jelly-duo fa-regular fa-bars"></i>
+                <i id="close-icon" onclick="closemenu()" class="fa-jelly fa-regular fa-circle-xmark"></i>
+            </button>
+            
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <p class="eyebrow">WELCOME TO SAVORIA</p>
+
+                    <h1>
+                        Fresh Food.
+                        <span>Great Taste.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Discover delicious meals made with fresh ingredients,
+                        carefully prepared by our passionate chefs.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary">
+                            Explore Menu
+                        </a>
+
+                        <a href="#reservation" class="btn btn-secondary">
+                            Reserve a Table
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="meal.avif"
+                        alt="Freshly prepared restaurant meal"
+                        width="700"
+                        height="700"
+                        fetchpriority="high"
+                        decoding="async"
+                    >
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+        <section class="about section" id="about">
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <img
+                        src="cheaf.avif"
+                        alt="Chef preparing fresh food"
+                        width="600"
+                        height="700"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                </div>
+
+                <div class="about-content">
+                    <p class="eyebrow">ABOUT US</p>
+
+                    <h2>
+                        A Passion for
+                        <span>Great Food</span>
+                    </h2>
+
+                    <p>
+                        At Savoria, we believe great food brings people
+                        together. Our chefs combine fresh ingredients,
+                        traditional techniques, and modern creativity
+                        to create unforgettable meals.
+                    </p>
+
+                    <p>
+                        Every dish is prepared with care so you can enjoy
+                        delicious food in a comfortable and welcoming
+                        atmosphere.
+                    </p>
+
+                    <a href="#menu" class="text-link">
+                        Discover Our Menu →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= FEATURES ================= -->
+        <section class="features section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">WHY CHOOSE US</p>
+
+                    <h2>
+                        Made With
+                        <span>Care</span>
+                    </h2>
+
+                    <p>
+                        Quality ingredients and passionate cooking
+                        in every dish.
+                    </p>
+                </div>
+
+
+                <div class="features-grid">
+
+                    <article class="feature-card">
+                        <div class="feature-icon">🍃</div>
+
+                        <h3>Fresh Ingredients</h3>
+
+                        <p>
+                            We carefully select fresh and quality
+                            ingredients for every meal.
+                        </p>
+                    </article>
+
+
+                    <article class="feature-card">
+                        <div class="feature-icon">👨‍🍳</div>
+
+                        <h3>Expert Chefs</h3>
+
+                        <p>
+                            Our experienced chefs prepare every dish
+                            with passion and creativity.
+                        </p>
+                    </article>
+
+
+                    <article class="feature-card">
+                        <div class="feature-icon">❤️</div>
+
+                        <h3>Made With Love</h3>
+
+                        <p>
+                            We put care into every plate to create
+                            memorable dining experiences.
+                        </p>
+                    </article>
+
+
+                    <article class="feature-card">
+                        <div class="feature-icon">⚡</div>
+
+                        <h3>Fast Service</h3>
+
+                        <p>
+                            Enjoy delicious food and friendly service
+                            without unnecessary waiting.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= MENU ================= -->
+        <section class="menu section" id="menu">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">OUR MENU</p>
+
+                    <h2>
+                        Popular
+                        <span>Dishes</span>
+                    </h2>
+
+                    <p>
+                        Some of our customers' favorite dishes.
+                    </p>
+                </div>
+
+
+                <div class="menu-grid">
+
+                    <article class="food-card">
+                        <img
+                            src="vagitable.avif"
+                            alt="Grilled chicken with vegetables"
+                            width="500"
+                            height="350"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="food-content">
+                            <div class="food-title">
+                                <h3>Grilled Chicken</h3>
+                                <strong>$14</strong>
+                            </div>
+
+                            <p>
+                                Tender grilled chicken served with
+                                fresh vegetables and herbs.
+                            </p>
+
+                            <a href="#reservation" class="food-link">
+                                Order Now →
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="food-card">
+                        <img
+                            src="pasta.avif"
+                            alt="Creamy pasta dish"
+                            width="500"
+                            height="350"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="food-content">
+                            <div class="food-title">
+                                <h3>Creamy Pasta</h3>
+                                <strong>$12</strong>
+                            </div>
+
+                            <p>
+                                Homemade pasta with a rich and creamy
+                                signature sauce.
+                            </p>
+
+                            <a href="#reservation" class="food-link">
+                                Order Now →
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="food-card">
+                        <img
+                            src="barger.avif"
+                            alt="Classic beef burger"
+                            width="500"
+                            height="350"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="food-content">
+                            <div class="food-title">
+                                <h3>Classic Burger</h3>
+                                <strong>$10</strong>
+                            </div>
+
+                            <p>
+                                Juicy beef burger with fresh vegetables
+                                and our special sauce.
+                            </p>
+
+                            <a href="#reservation" class="food-link">
+                                Order Now →
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="food-card">
+                        <img
+                            src="pazza.avif"
+                            alt="Margherita pizza"
+                            width="500"
+                            height="350"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div class="food-content">
+                            <div class="food-title">
+                                <h3>Margherita Pizza</h3>
+                                <strong>$11</strong>
+                            </div>
+
+                            <p>
+                                Fresh tomato, mozzarella cheese and
+                                basil on a crispy crust.
+                            </p>
+
+                            <a href="#reservation" class="food-link">
+                                Order Now →
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="center">
+                    <a href="#menu" class="btn btn-primary">
+                        View Full Menu
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= SPECIAL OFFER ================= -->
+        <section class="special section">
+            <div class="container special-box">
+
+                <div>
+                    <p class="eyebrow">CHEF'S SPECIAL</p>
+
+                    <h2>
+                        Taste Something
+                        <span>Special</span>
+                    </h2>
+
+                    <p>
+                        Enjoy our signature grill platter with fresh
+                        vegetables, crispy potatoes and our special sauce.
+                    </p>
+                </div>
+
+                <div class="special-price">
+                    <span>Only</span>
+                    <strong>$19.99</strong>
+
+                    <a href="#reservation" class="btn btn-light">
+                        Order Now
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= GALLERY ================= -->
+        <section class="gallery section" id="gallery">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">OUR GALLERY</p>
+
+                    <h2>
+                        A Taste of
+                        <span>Savoria</span>
+                    </h2>
+                </div>
+
+                <div class="gallery-grid">
+
+                    <img
+                        src="foods.avif"
+                        alt="Restaurant food"
+                        width="600"
+                        height="450"
+                        loading="lazy"
+                    >
+
+                    <img
+                        src="restaurent.avif"
+                        alt="Restaurant interior"
+                        width="600"
+                        height="450"
+                        loading="lazy"
+                    >
+
+                    <img
+                        src="fress-meal.avif"
+                        alt="Fresh restaurant meal"
+                        width="600"
+                        height="450"
+                        loading="lazy"
+                    >
+
+                    <img
+                        src="table.avif"
+                        alt="Restaurant dining table"
+                        width="600"
+                        height="450"
+                        loading="lazy"
+                    >
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= RESERVATION ================= -->
+        <section class="reservation section" id="reservation">
+            <div class="container reservation-grid">
+
+                <div class="reservation-content">
+                    <p class="eyebrow">RESERVATION</p>
+
+                    <h2>
+                        Reserve Your
+                        <span>Table</span>
+                    </h2>
+
+                    <p>
+                        Planning a special dinner? Reserve your table
+                        and enjoy an unforgettable experience at Savoria.
+                    </p>
+
+                    <div class="contact-info">
+                        <p>📍 faisalabad, samundri road</p>
+                        <p>📞 +92 3284614857</p>
+                        <p>✉️ usamalatif099@gmail.com</p>
+                    </div>
+                </div>
+
+
+                <form class="reservation-form">
+
+                    <label for="name">Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Your name"
+                        required
+                    >
+
+                    <label for="email">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Your email"
+                        required
+                    >
+
+                    <div class="form-row">
+
+                        <div>
+                            <label for="date">Date</label>
+                            <input
+                                type="date"
+                                id="date"
+                                name="date"
+                                required
+                            >
+                        </div>
+
+                        <div>
+                            <label for="guests">Guests</label>
+                            <select id="guests" name="guests">
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Book My Table
+                    </button>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer" id="contact">
+
+        <div class="container footer-grid">
+
+            <div>
+                <a href="#home" class="logo">Savoria</a>
+
+                <p>
+                    Fresh food, great taste and memorable moments.
+                </p>
+            </div>
+
+
+            <div>
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+            </div>
+
+
+            <div>
+                <h3>Contact</h3>
+
+                <p>Islamabad, Pakistan</p>
+                <p>+92 3284614857</p>
+                <p>usamalatif099@gmail.com</p>
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+            <p>
+                Usama Dev 2026 Savoria Restaurant. All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
