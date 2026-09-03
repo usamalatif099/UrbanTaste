@@ -9,7 +9,7 @@ html {
 }
 
 body {
-    font-family: "Inter", sans-serif;
+    font-family:  Arial, sans-serif;
     line-height: 1.6;
     background: #fff;
     color: #222;
@@ -209,6 +209,8 @@ h1 span {
 }
 
 .hero-image img {
+    display: block;
+    height:auto;
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
